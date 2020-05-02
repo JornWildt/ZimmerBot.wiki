@@ -8,4 +8,7 @@ You can do pattern matching with `+` and `*` to match at least one word (and mor
     > hello my name is +
     : Hi <1>
 
-The output text references a placeholder `<1>` which will be substituted with the first matching input of either `+` or `*`.
+The output text references a placeholder `<1>` which will be substituted with the first matching input of either `+` or `*`. So a dialog could look like this:
+
+    > hello my name is Johnathan Livingstone
+    BOT: Hi Johnathan Livingstone
