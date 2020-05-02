@@ -10,5 +10,5 @@ You can do pattern matching with `+` and `*` to match at least one word (and mor
 
 The output text references a placeholder `<1>` which will be substituted with the first matching input of either `+` or `*`. So a dialog could look like this:
 
-    > hello my name is Johnathan Livingstone
+    > hello, my name is Johnathan Livingstone
     BOT: Hi Johnathan Livingstone
