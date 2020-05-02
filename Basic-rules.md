@@ -3,4 +3,9 @@ The most basic rule uses `>` to indicate a regular expression match and `:` for 
     > Hello
     : Hi, nice to meet you
 
+You can do pattern matching with `+` and `*` to match at least one word (and more) or zero words (and more). As an example, the following rule uses `+` to match one or more words for your name:
 
+    > hello my name is +
+    : Hi <1>
+
+The output text references a placeholder `<1>` which will be substituted with the first matching input of either `+` or `*`.
