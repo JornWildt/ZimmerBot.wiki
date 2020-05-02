@@ -2,6 +2,8 @@ The ZimmerBot language recognizes the following types of expressions:
 
     TEXT - Exact match of the characters in TEXT.
 
+    space - Blank space delimites word sequences.
+
     *    - Zero or more words.
 
     +    - One or more words
@@ -17,6 +19,6 @@ Examples:
 
     The brown fox - Matches exactly the words "The brown fox" and nothing else.
 
-    The brown fox | hello - matches either "The brown fox" or "hello" and nothing else.
+    The brown fox | hello - Matches either "The brown fox" or "hello" and nothing else.
 
     
