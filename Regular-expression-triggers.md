@@ -31,4 +31,4 @@ Examples:
 
     I like + - Matches "I like" plus anything else the user adds, like "I like cats and dogs".
 
-    I like * - Matches "I like" plus anything else the user adds - or nothing, for instance "I like".
+    I like * - Matches "I like" plus anything else the user adds - even if the user adds nothing more.
