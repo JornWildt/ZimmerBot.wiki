@@ -1,6 +1,8 @@
 The behavior of a chatbot built with ZimmerBot builds on a set of rules declaring "triggers" and "actions". The trigger indicates when the rule is to be executed and the action is the operation for the chatbot to perform - most often simply spelling out some text.
 
-The most basic rule in ZimmerBot uses `>` to indicate a [regular expression trigger](Regular-expression-triggers) and `:` for output text. For instance the following rule that matches the input "hello" (and nothing but that) and then generates the output "Hi, nice to meet you".
+## Regular expression triggers
+
+The most basic rule in ZimmerBot uses `>` to indicate a [regular expression trigger](Regular-expression-triggers) and `:` for output text. Like for instance the following rule that matches the input "hello" (and nothing but that) and then generates the output "Hi, nice to meet you".
 
     > Hello
     : Hi, nice to meet you
@@ -14,3 +16,24 @@ The output text references a placeholder `<1>` which will be substituted with th
 
     > hello, my name is Johnathan Livingstone
     BOT: Hi Johnathan Livingstone
+
+## Intent matching
+
+ZimmerBot may also do intent-matching, that is, configuring various "intents" in one part and then trigger rules based on those intents in another part.
+
+Intents are defined using the keyword "pattern"
+
+    ! pattern (intent = which_day_is_it, type = q)
+    {
+      > which day is it
+      > what day is it
+      > which day is it today
+    }
+
+and intents can then be matched with `>>` as here:
+
+    >> which_day_is_it
+    : Your best day
+
+## Configuration files
+
