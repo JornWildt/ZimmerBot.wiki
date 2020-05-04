@@ -1,6 +1,6 @@
 The behavior of a chatbot built with ZimmerBot builds on a set of rules declaring "triggers" and "actions". The trigger indicates when the rule is to be executed and the action is the operation for the chatbot to perform - most often simply spelling out some text.
 
-The most basic rule in ZimmerBot uses `>` to indicate a [regular expression trigger](regular-expressions) and `:` for output text. For instance the following rule that matches the input "hello" (and nothing but that) and then generates the output "Hi, nice to meet you".
+The most basic rule in ZimmerBot uses `>` to indicate a [regular expression trigger](Regular-expression-triggers) and `:` for output text. For instance the following rule that matches the input "hello" (and nothing but that) and then generates the output "Hi, nice to meet you".
 
     > Hello
     : Hi, nice to meet you
