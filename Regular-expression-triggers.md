@@ -34,3 +34,14 @@ Examples:
     I like * - Matches "I like" plus anything else the user adds - even an empty string.
 
     I like (hot | cold)? tea - Matches "I like hot tea", "I like cold tea" and "I like tea".
+
+# Output matches
+
+Any wildcard matched will be made available in the output template as a numbered placeholder. Such placeholders can the be referenced in the output template as `<1>` ... `<N>`.
+
+Here is one example that combines wildcard matches and placeholders:
+
+    > I like (hot | cold) tea
+    : I also prefer my tea <1>
+
+The numbers are assigned from left to right when going through the expression.
