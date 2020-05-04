@@ -1,14 +1,14 @@
 Regular expression triggers uses various wild card techniques to match user input. With these patterns there is no guessing or fuzzy matching the input - either there is an exact match, or there is no match.
 
-Regular expression matching is specified with the `>` character, as in the following pattern that matches either "I like vanilla" or "I like chokolate":
+Regular expression matching is specified using the `>` character, as in the following pattern that matches either "I like vanilla" or "I like chocolate":
 
-    > I like (vanilla | chokolate)
+    > I like (vanilla | chocolate)
 
 The ZimmerBot language recognizes the following types of expressions in triggers:
 
     TEXT - Exact match of the characters in TEXT.
 
-    space - Blank space delimites word sequences.
+    space - Blank space delimits word sequences.
 
     *    - Zero or more words.
 
@@ -27,4 +27,8 @@ Examples:
 
     The brown fox | hello - Matches either "The brown fox" or "hello" and nothing else.
 
-    
+    I like (vanilla | chocolate) - Matches either "I like vanilla" or "I like chocolate".
+
+    I like + - Matches "I like" plus anything else the user adds, like "I like cats and dogs".
+
+    I like * - Matches "I like" plus anything else the user adds - or nothing, for instance "I like".
