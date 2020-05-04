@@ -32,3 +32,5 @@ Examples:
     I like + - Matches "I like" plus anything else the user adds, like "I like cats and dogs".
 
     I like * - Matches "I like" plus anything else the user adds - even an empty string.
+
+    I like (hot | cold)? tea - Matches "I like hot tea", "I like cold tea" and "I like tea".
