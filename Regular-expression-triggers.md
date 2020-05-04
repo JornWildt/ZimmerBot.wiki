@@ -1,6 +1,6 @@
 Regular expression triggers uses various wild card techniques to match user input. With these patterns there is no guessing or fuzzy matching the input - either there is an exact match, or there is no match.
 
-Regular expression matching is specified with the `>` character, as in the following pattern that matches either "I like vanilla" og "I like chokolate":
+Regular expression matching is specified with the `>` character, as in the following pattern that matches either "I like vanilla" or "I like chokolate":
 
     > I like (vanilla | chokolate)
 
