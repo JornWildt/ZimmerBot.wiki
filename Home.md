@@ -6,5 +6,5 @@ ZimmerBot is a framework for building chatbots. It combines pattern matching, so
 
 # Getting started
 
-Read the [introduction](introduction), try out the Eliza implementation right out of the box - and then continue to play with the [console application](console.application).
+Read the [introduction](introduction), try out the [Eliza implementation](eliza) right out of the box - and then continue to play with the [console application](console.application).
 
