@@ -41,3 +41,8 @@ There is much more to intent matching as described in [Intent matching](intent-m
 
 ## Configuration files
 
+ZimmerBot loads all of it's configuration from a set of configuration files with the extension *.zbot. Typically these files are organised as follows:
+
+* intent_xxx.zbot - defines various intents for use in other files. The same intent may be used in different contexts and thus it makes sense to define them in separate files.
+* topic_xxx.zbot - defines rules for one specific topic, like for instance all the rules need to talk about the weather and get a weather forecast.
+* facts_xxx.zbot - defines facts known by the chatbot using the semantic Resource Definition Framework (RDF) as the underlying [knowledge representation](knowledge representation).
