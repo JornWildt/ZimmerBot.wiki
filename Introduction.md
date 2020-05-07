@@ -45,4 +45,12 @@ ZimmerBot loads all of it's configuration from a set of configuration files with
 
 * intent_xxx.zbot - defines various intents for use in other files. The same intent may be used in different contexts and thus it makes sense to define them in separate files.
 * topic_xxx.zbot - defines rules for one specific topic, like for instance all the rules need to talk about the weather and get a weather forecast.
-* facts_xxx.zbot - defines facts known by the chatbot using the semantic Resource Definition Framework (RDF) as the underlying [knowledge representation](knowledge representation).
+* facts_xxx.zbot - defines facts known by the chatbot using the semantic Resource Definition Framework (RDF) as the underlying [knowledge representation](knowledge-representation).
+
+## Runtime
+
+ZimmerBot is basically a .NET library that functions as a runtime environment for a chatbot - it accepts inputs and generates output, but it is not connected any user-faced input/output channel such as the command line or a website - this is something a programmer must add before anyone can interact with the chatbot.
+
+To get started quickly though, ZimmerBot comes with a pre-configured [console application](console-application) which can be started from the Windows command line. Use this application to play with ZimmerBot.
+
+Beware that ZimmerBot's runtime works asynchronously, meaning your program passes inputs to the runtime and then waits for callbacks providing output at some time later on. Using an asynchronously protocol like this allows the chatbot to return with multiple, delayed, messages as a response to user input - or even generate output all by its own, if for instance it is configured to congratulate the user if it turns out to be his/her birthday.
