@@ -1,6 +1,6 @@
-The behavior of a chatbot built with ZimmerBot builds on a set of rules declaring "triggers" and "actions". The trigger indicates when the rule is to be executed and the action is the operation for the chatbot to perform - most often simply spelling out some text.
+The behavior of a chatbot built with ZimmerBot builds on a set of rules declaring "triggers" and "actions". The trigger indicates when the rule is to be executed and the action is the operation for the chatbot to perform - most often simply spelling out some text, but it may also even be executing code that reaches out to external service for help.
 
-Triggers uses either regular expression matching on the user input or a more "fuzzy" intent matching where the user input is matched against various intent patterns to derive the users intent. Intent patterns are matched using statistical algorithms and allows for some variations that are hard to encode in regular expressions.
+Triggers use either regular expression matching on the user input or a more "fuzzy" intent matching where the user input is matched against various intent patterns to derive the users intent. Intent patterns are matched using statistical algorithms and allows for some variations that are hard to encode in regular expressions.
 
 ## Regular expression triggers
 
